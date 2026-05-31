@@ -209,7 +209,7 @@ blinkit-sales-performance-dashboard
 
 ### Connect with Me
 
-- LinkedIn: www.linkedin.com/in/raj-lalji-pandey
+- LinkedIn: [www.linkedin.com/in/raj-lalji-pandey](https://www.linkedin.com/in/rajlaljipandey/)
 - GitHub: https://github.com/rajlaljipandey
 
 ---
